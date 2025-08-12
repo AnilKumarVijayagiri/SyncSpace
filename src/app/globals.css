@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: linear-gradient(to right, #f97316, #2563eb);
+  --foreground: #111827;
+  --primary: black; /* Indigo */
+  --secondary: #06b6d4; /* Cyan */
+  --accent: #f97316; /* Orange */
+  --card-bg: #ffffff;
+  --hover-bg: #e0e7ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #F5F5DC;
+    --foreground: #F5F5DC;
+    --primary: brown;
+    --secondary: #22d3ee;
+    --accent: #fb923c;
+    --card-bg: #1e293b;
+    --hover-bg: #334155;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+}
